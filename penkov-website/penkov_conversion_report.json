@@ -1,0 +1,12 @@
+{
+  "source": "/Users/pabo/Desktop/2penkov-website/penkov-website/www",
+  "output": "/Users/pabo/Desktop/2penkov-website/penkov-website/docs",
+  "site_base": "https://pqb0.github.io/penkov-website/",
+  "rendered_php_pages": 0,
+  "php_errors": [],
+  "missing_local_links": [],
+  "missing_unique_targets": 0,
+  "top_missing_targets": [],
+  "path_repairs": [],
+  "warnings": []
+}
