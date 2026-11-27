@@ -98,8 +98,7 @@ the structure theory of representations, Acta Applicandae Mathematicae,
 </li>
 
 <LI>
-40. Borel subalgebras of <IMG WIDTH="54" HEIGHT="37" ALIGN="MIDDLE" BORDER="0" SRC="img84.png"
-ALT="$gl(\infty)$">, Resenhas IME-USP 6 (2004),111-119 (with I. Dimitrov).
+40. Borel subalgebras of \(\mathfrak{gl}(\infty)\), Resenhas IME-USP 6 (2004),111-119 (with I. Dimitrov).
 <a href="./papers/borel_subalg_dimitrov_penkov.pdf">download</a>
 </LI>
 
