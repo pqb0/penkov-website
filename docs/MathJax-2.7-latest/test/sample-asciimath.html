@@ -7,7 +7,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<script type="text/javascript" src="/penkov-website/MathJax-2.7-latest/MathJax.js?config=AM_HTMLorMML-full"></script>
+
 
 </head>
 <body>
@@ -19,5 +19,19 @@ When `a != 0`, there are two solutions to `ax^2 + bx + c = 0` and they are
 `x = (-b +- sqrt(b^2-4ac))/(2a) .`
 </p>
 
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

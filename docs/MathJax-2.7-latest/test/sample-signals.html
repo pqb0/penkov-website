@@ -65,7 +65,7 @@
   MathJax.Hub.Queue(function () {Message("*** MathJax is done ***")});
 
 </script>
-<script type="text/javascript" src="/penkov-website/MathJax-2.7-latest/MathJax.js"></script>
+
 
 <style>
   .output {
@@ -138,5 +138,19 @@ All Messages:
 })();
 </script>
 
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

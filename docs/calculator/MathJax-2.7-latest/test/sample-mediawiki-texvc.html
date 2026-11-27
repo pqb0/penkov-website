@@ -12,7 +12,7 @@ MathJax.Hub.Config({
     tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}});
 
     </script>
-    <script type="text/javascript" src="/penkov-website/calculator/MathJax-2.7-latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+    
 </head>
 <body>
 <ol>
@@ -100,5 +100,19 @@ MathJax.Hub.Config({
     <li>Z:$\Z$</li>
     <li>Zeta:$\Zeta$</li>
 </ol>
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

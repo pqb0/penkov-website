@@ -24,7 +24,7 @@ MathJax.Hub.Config({
   }
 });
 </script>
-<script type="text/javascript" src="/penkov-website/calculator/MathJax-2.7-latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
 
 </head>
 <body>
@@ -61,5 +61,19 @@ and
 \[
   \{\,z\in\CC \mid z^2 = \bold{\alpha}\,\}
 \]
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

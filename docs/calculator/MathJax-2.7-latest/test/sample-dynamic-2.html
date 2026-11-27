@@ -13,7 +13,7 @@
     tex2jax: { inlineMath: [['$','$'],['\\(','\\)']] }
   });
 </script>
-<script type="text/javascript" src="/penkov-website/calculator/MathJax-2.7-latest/MathJax.js?config=TeX-MML-AM_HTMLorMML"></script>
+
 
 <script>
 var Preview = {
@@ -127,5 +127,19 @@ visibility:hidden; position:absolute; top:0; left: 0"></div>
 Preview.Init();
 </script>
 
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

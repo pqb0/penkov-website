@@ -22,7 +22,7 @@
     document.getElementById("step").disabled = false;
   });
 </script>
-<script type="text/javascript" src="/penkov-website/calculator/MathJax-2.7-latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
 
 <script type="text/javascript">
 //
@@ -93,5 +93,19 @@ Expand the following:
 <input type="button" onclick="ResetSteps()" value="Reset" id="reset" disabled="true" />
 </blockquote>
 
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

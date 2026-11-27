@@ -10,7 +10,7 @@
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({ TeX: { equationNumbers: {autoNumber: "AMS"} } });
 </script>
-<script type="text/javascript" src="/penkov-website/MathJax-2.7-latest/MathJax.js?config=TeX-AMS_HTML"></script>
+
 
 <style>
 h1 {
@@ -135,5 +135,19 @@ a_2& =b_2+c_2-d_2+e_2
 
 </div>
 
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>

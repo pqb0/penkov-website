@@ -59,7 +59,7 @@ var MathQuillHasMatrixSupport = true;
   <!--script src ="//ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js">
 </script-->
 <script src = "https://apis.google.com/js/client:platform.js?onload=start" async defer></script>
-<script type = "text/javascript" src = "/penkov-website/MathJax-2.7-latest/MathJax.js?config=TeX-AMS_HTML-full,/calculator-html/mathjax-calculator-setup.js" onerror = "errorLoadingScript(this);"></script>
+
 <script type = "text/javascript" src = "/penkov-website/calculator-html/pathnames.js"></script>
 <script type = "text/javascript" src = "/penkov-website/calculator-html/server_information.js"></script>
 <script type = "text/javascript" src = "/penkov-website/calculator-html/ids_dom_elements.js"></script>
@@ -666,5 +666,19 @@ function browserify() {
 
 </div><!--divPage-->
 
+
+<!-- PENKOV_MATHJAX_START -->
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']],
+    processEscapes: true
+  },
+  options: {skipHtmlTags: ['script','noscript','style','textarea','pre','code']}
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+<!-- PENKOV_MATHJAX_END -->
 </body>
 </html>
