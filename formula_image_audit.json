@@ -1,0 +1,3153 @@
+{
+  "mode": "dry-run",
+  "pages_scanned": 4189,
+  "images_converted": 302,
+  "files_changed": [
+    "www/cv_old.php",
+    "www/shortCV.html",
+    "www/cv1.php",
+    "www/pubs.php",
+    "www/cv.php",
+    "www/papers/pubs.php",
+    "www/www/pubs.php",
+    "www/www/cv.php",
+    "www/cvs/cv.php",
+    "docs/cv1.html",
+    "docs/shortCV.html",
+    "docs/pubs.html",
+    "docs/cv.html",
+    "docs/cv_old.html",
+    "docs/cvs/cv.html"
+  ],
+  "converted": [
+    {
+      "file": "www/cv_old.php",
+      "line": 319,
+      "image": "img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 349,
+      "image": "img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 352,
+      "image": "img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 360,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 364,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 403,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 407,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 410,
+      "image": "img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 419,
+      "image": "img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 450,
+      "image": "img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 453,
+      "image": "img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 484,
+      "image": "img83.png",
+      "latex": "gl_{\\infty}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv_old.php",
+      "line": 524,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 61,
+      "image": "img1.png",
+      "latex": "\\textstyle \\parbox{40mm}{\\bf Personal}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 64,
+      "image": "img2.png",
+      "latex": "\\textstyle \\parbox{105mm}{US citizen, born May 19, 1957, in Sofia,\nBulgaria,\\\\ wife Irina Sousokolova, son Boyan and daughter Anna}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 85,
+      "image": "img3.png",
+      "latex": "\\textstyle \\parbox{40mm}{June 1982}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 88,
+      "image": "img4.png",
+      "latex": "\\textstyle \\parbox{105mm}{Master Degree in Mathematics\\\\\nMoscow State University \\\\ Thesis: The inverse Penrose\ntransform\\\\\nAdviser: Professor Yu. I. Manin\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 96,
+      "image": "img5.png",
+      "latex": "\\textstyle \\parbox{40mm}{Oct. 1987}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 99,
+      "image": "img6.png",
+      "latex": "\\textstyle \\parbox{105mm}{Candidate of Physical and Mathematical Sciences (Ph.D...\n...sor Yu. I. Manin\\\\\nOfficial referees: Professors D. Zhelobenko and A. Rudakov}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 121,
+      "image": "img7.png",
+      "latex": "\\textstyle \\parbox{40mm}{1991-1995}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 124,
+      "image": "img8.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF research grant (jointly with R.\\,E.\\,Block and\nV.\\,Chari).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 130,
+      "image": "img9.png",
+      "latex": "\\textstyle \\parbox{40mm}{1995}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 133,
+      "image": "img10.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF grant for organizing the conference in honor of\nR.\\,E.\\,Block (jointly with V.\\,Chari).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 139,
+      "image": "img9.png",
+      "latex": "\\textstyle \\parbox{40mm}{1995}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 142,
+      "image": "img11.png",
+      "latex": "\\textstyle \\parbox{105mm}{Grant from the Erwin Schr\\uml odinger Institute for t...\n... with Applications to Mathematical\nPhysics'' (jointly with Joseph A. Wolf).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 149,
+      "image": "img12.png",
+      "latex": "\\textstyle \\parbox{40mm}{1996}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 152,
+      "image": "img13.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF grant for support of US graduate students at the\nErwin Schr\\uml odinger Institute.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 158,
+      "image": "img14.png",
+      "latex": "\\textstyle \\parbox{40mm}{1995--1997}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 161,
+      "image": "img15.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF research grant.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 166,
+      "image": "img16.png",
+      "latex": "\\textstyle \\parbox{40mm}{1997--2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 169,
+      "image": "img17.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF Group Infrastructure Grant \\lq\\lq Lie Groups, Lie\nAlge...\n...d Their Representations'' (jointly with Joseph A.\nWolf and Geoffrey Mason).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 177,
+      "image": "img18.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan--May, 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 180,
+      "image": "img19.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the one-semester MSRI Program\n\\lq\\lq Repres...\n...intly with Edward Frenkel, Victor Kac, Vera Serganova and\nGregg Zuckerman).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 188,
+      "image": "img20.png",
+      "latex": "\\textstyle \\parbox{40mm}{April 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 191,
+      "image": "img21.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the MSRI Workshop \\lq\\lq Quantum field theory\nand supersymmetry''.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 197,
+      "image": "img22.png",
+      "latex": "\\textstyle \\parbox{40mm}{Sept. 2003}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 200,
+      "image": "img23.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the workshop \\lq\\lq Locally finite Lie algebras\nat the Banff Research Institute, Canada.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 206,
+      "image": "img24.png",
+      "latex": "\\textstyle \\parbox{40mm}{2003--2006}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 209,
+      "image": "img25.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF Grant \\lq\\lq Lie Groups, Lie Algebras\nand Their Representations'' (jointly with Joseph A. Wolf and\nGeoffrey Mason).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 231,
+      "image": "img26.png",
+      "latex": "\\textstyle \\parbox{40mm}{1982-83}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 234,
+      "image": "img27.png",
+      "latex": "\\textstyle \\parbox{105mm}{Research Assistant, Institute of Mathematics\\\\\nBulgarian Academy of Sciences, Sofia\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 240,
+      "image": "img28.png",
+      "latex": "\\textstyle \\parbox{40mm}{May-June 1986}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 243,
+      "image": "img29.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at Institute Fourier,\nGrenoble, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 249,
+      "image": "img30.png",
+      "latex": "\\textstyle \\parbox{40mm}{1987-89}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 252,
+      "image": "img31.png",
+      "latex": "\\textstyle \\parbox{105mm}{Research Fellow, Section of Algebra, Institute of\nMathematics, Bulgarian Academy of Sciences, Sofia, Bulgaria\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 258,
+      "image": "img32.png",
+      "latex": "\\textstyle \\parbox{40mm}{Oct. 1989}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 261,
+      "image": "img33.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University\nof Paris VII, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 267,
+      "image": "img34.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan.-Dec. 1990}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 270,
+      "image": "img35.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Assistant Professor, Department of Mathematics,\nUniversity of California at Berkeley\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 276,
+      "image": "img36.png",
+      "latex": "\\textstyle \\parbox{40mm}{June-July 1990}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 279,
+      "image": "img37.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the University of G\\uml ottingen,\nGermany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 285,
+      "image": "img38.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan.--June 1991}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 288,
+      "image": "img39.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Assistant Professor, Department of Mathematics,\nUniversity of California at Davis\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 294,
+      "image": "img40.png",
+      "latex": "\\textstyle \\parbox{40mm}{July 1991--June 1993}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 297,
+      "image": "img41.png",
+      "latex": "\\textstyle \\parbox{105mm}{Assistant Professor, Department of Mathematics,\\\\\nUniversity of California at Riverside\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 303,
+      "image": "img42.png",
+      "latex": "\\textstyle \\parbox{40mm}{Sept.--Oct. 1993}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 306,
+      "image": "img43.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Erwin Schr\\uml odinger\nInstitute,\\\\ Vienna, Austria\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 312,
+      "image": "img44.png",
+      "latex": "\\textstyle \\parbox{40mm}{July 1993--June 2000}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 315,
+      "image": "img45.png",
+      "latex": "\\textstyle \\parbox{105mm}{Associate Professor (tenured\nappointment), Department of Mathematics, University of\nCalifornia at Riverside\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 322,
+      "image": "img46.png",
+      "latex": "\\textstyle \\parbox{40mm}{Apr.--May 1996}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 325,
+      "image": "img47.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar and Program Organizer at\nThe Erwin Schr\\uml odinger Institute, Vienna, Austria\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 331,
+      "image": "img48.png",
+      "latex": "\\textstyle \\parbox{40mm}{June 1996}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 334,
+      "image": "img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 340,
+      "image": "img50.png",
+      "latex": "\\textstyle \\parbox{40mm}{June 1997}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 343,
+      "image": "img51.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University of Burgundy\\\\\nDijon, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 349,
+      "image": "img52.png",
+      "latex": "\\textstyle \\parbox{40mm}{Sept. 1997}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 352,
+      "image": "img53.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University Louis\nPasteur,\\\\ Strasbourg, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 358,
+      "image": "img54.png",
+      "latex": "\\textstyle \\parbox{40mm}{Aug.--Sept. 1998}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 361,
+      "image": "img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 367,
+      "image": "img55.png",
+      "latex": "\\textstyle \\parbox{40mm}{Nov. 1999}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 370,
+      "image": "img56.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University of Hamburg, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 375,
+      "image": "img57.png",
+      "latex": "\\textstyle \\parbox{40mm}{April-June 2000}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 378,
+      "image": "img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 384,
+      "image": "img58.png",
+      "latex": "\\textstyle \\parbox{40mm}{July 2000 -- Oct 2004}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 387,
+      "image": "img59.png",
+      "latex": "\\textstyle \\parbox{105mm}{Professor (tenured appointment), Department\nof\\\\ Mathematics, University of California at Riverside\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 393,
+      "image": "img60.png",
+      "latex": "\\textstyle \\parbox{40mm}{Aug.--Sept. 2001}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 396,
+      "image": "img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 402,
+      "image": "img61.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan.--March 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 405,
+      "image": "img62.png",
+      "latex": "\\textstyle \\parbox{105mm}{Program organizer and MSRI scholar, MSRI, Berkeley\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 410,
+      "image": "img63.png",
+      "latex": "\\textstyle \\parbox{40mm}{Aug.--Sept. 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 413,
+      "image": "img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 419,
+      "image": "img64.png",
+      "latex": "\\textstyle \\parbox{40mm}{Fall 2003}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 422,
+      "image": "img65.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at Yale University\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 427,
+      "image": "img66.png",
+      "latex": "\\textstyle \\parbox{40mm}{Spring 2004}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 430,
+      "image": "img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute \nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 436,
+      "image": "img67.png",
+      "latex": "\\textstyle \\parbox{40mm}{Fall 2004--present}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 439,
+      "image": "img68.png",
+      "latex": "\\textstyle \\parbox{105mm}{Professor, Jacobs University Bremen,\\\\\nGermany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 445,
+      "image": "img67.png",
+      "latex": "\\textstyle \\parbox{40mm}{Fall 2004--present}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 448,
+      "image": "img68.png",
+      "latex": "\\textstyle \\parbox{105mm}{Professor, Jacobs University Bremen,\\\\\nGermany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 472,
+      "image": "img69.png",
+      "latex": "D",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 492,
+      "image": "img70.png",
+      "latex": "\\textstyle \\parbox{40mm}{2004}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 495,
+      "image": "img71.png",
+      "latex": "\\textstyle \\parbox{105mm}{Founding coorganizer of the Program ''Darstellungsthe...\n...U-Bremen and the Universities of Bochum,\nDarmstadt, Hamburg, and K\\uml oln.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 504,
+      "image": "img72.png",
+      "latex": "\\textstyle \\parbox{40mm}{2005}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 507,
+      "image": "img73.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the International Conference in Honor of\nR.O. Wells, Jr., IUB, December 1-2, 2005.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 591,
+      "image": "img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 621,
+      "image": "img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 624,
+      "image": "img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 632,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 636,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 675,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 679,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 682,
+      "image": "img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 691,
+      "image": "img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 722,
+      "image": "img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 725,
+      "image": "img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 756,
+      "image": "img83.png",
+      "latex": "gl_{\\infty}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 796,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 330,
+      "image": "img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 360,
+      "image": "img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 363,
+      "image": "img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 371,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 375,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 414,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 418,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 421,
+      "image": "img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 430,
+      "image": "img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 461,
+      "image": "img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 464,
+      "image": "img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv1.php",
+      "line": 511,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/pubs.php",
+      "line": 101,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 346,
+      "image": "img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 376,
+      "image": "img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 379,
+      "image": "img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 387,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 391,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 430,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 434,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 437,
+      "image": "img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 446,
+      "image": "img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 477,
+      "image": "img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 480,
+      "image": "img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cv.php",
+      "line": 527,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/papers/pubs.php",
+      "line": 101,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/pubs.php",
+      "line": 62,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 329,
+      "image": "img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 359,
+      "image": "img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 362,
+      "image": "img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 370,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 374,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 413,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 417,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 420,
+      "image": "img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 429,
+      "image": "img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 460,
+      "image": "img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 463,
+      "image": "img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/www/cv.php",
+      "line": 510,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 338,
+      "image": "img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 368,
+      "image": "img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 371,
+      "image": "img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 379,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 383,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 422,
+      "image": "img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 426,
+      "image": "img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 429,
+      "image": "img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 438,
+      "image": "img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 469,
+      "image": "img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 472,
+      "image": "img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "www/cvs/cv.php",
+      "line": 519,
+      "image": "img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 506,
+      "image": "/penkov-website/img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 536,
+      "image": "/penkov-website/img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 539,
+      "image": "/penkov-website/img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 547,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 551,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 590,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 594,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 597,
+      "image": "/penkov-website/img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 606,
+      "image": "/penkov-website/img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 637,
+      "image": "/penkov-website/img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 640,
+      "image": "/penkov-website/img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 687,
+      "image": "/penkov-website/img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 61,
+      "image": "/penkov-website/img1.png",
+      "latex": "\\textstyle \\parbox{40mm}{\\bf Personal}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 64,
+      "image": "/penkov-website/img2.png",
+      "latex": "\\textstyle \\parbox{105mm}{US citizen, born May 19, 1957, in Sofia,\nBulgaria,\\\\ wife Irina Sousokolova, son Boyan and daughter Anna}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 85,
+      "image": "/penkov-website/img3.png",
+      "latex": "\\textstyle \\parbox{40mm}{June 1982}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 88,
+      "image": "/penkov-website/img4.png",
+      "latex": "\\textstyle \\parbox{105mm}{Master Degree in Mathematics\\\\\nMoscow State University \\\\ Thesis: The inverse Penrose\ntransform\\\\\nAdviser: Professor Yu. I. Manin\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 96,
+      "image": "/penkov-website/img5.png",
+      "latex": "\\textstyle \\parbox{40mm}{Oct. 1987}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 99,
+      "image": "/penkov-website/img6.png",
+      "latex": "\\textstyle \\parbox{105mm}{Candidate of Physical and Mathematical Sciences (Ph.D...\n...sor Yu. I. Manin\\\\\nOfficial referees: Professors D. Zhelobenko and A. Rudakov}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 121,
+      "image": "/penkov-website/img7.png",
+      "latex": "\\textstyle \\parbox{40mm}{1991-1995}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 124,
+      "image": "/penkov-website/img8.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF research grant (jointly with R.\\,E.\\,Block and\nV.\\,Chari).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 130,
+      "image": "/penkov-website/img9.png",
+      "latex": "\\textstyle \\parbox{40mm}{1995}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 133,
+      "image": "/penkov-website/img10.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF grant for organizing the conference in honor of\nR.\\,E.\\,Block (jointly with V.\\,Chari).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 139,
+      "image": "/penkov-website/img9.png",
+      "latex": "\\textstyle \\parbox{40mm}{1995}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 142,
+      "image": "/penkov-website/img11.png",
+      "latex": "\\textstyle \\parbox{105mm}{Grant from the Erwin Schr\\uml odinger Institute for t...\n... with Applications to Mathematical\nPhysics'' (jointly with Joseph A. Wolf).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 149,
+      "image": "/penkov-website/img12.png",
+      "latex": "\\textstyle \\parbox{40mm}{1996}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 152,
+      "image": "/penkov-website/img13.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF grant for support of US graduate students at the\nErwin Schr\\uml odinger Institute.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 158,
+      "image": "/penkov-website/img14.png",
+      "latex": "\\textstyle \\parbox{40mm}{1995--1997}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 161,
+      "image": "/penkov-website/img15.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF research grant.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 166,
+      "image": "/penkov-website/img16.png",
+      "latex": "\\textstyle \\parbox{40mm}{1997--2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 169,
+      "image": "/penkov-website/img17.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF Group Infrastructure Grant \\lq\\lq Lie Groups, Lie\nAlge...\n...d Their Representations'' (jointly with Joseph A.\nWolf and Geoffrey Mason).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 177,
+      "image": "/penkov-website/img18.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan--May, 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 180,
+      "image": "/penkov-website/img19.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the one-semester MSRI Program\n\\lq\\lq Repres...\n...intly with Edward Frenkel, Victor Kac, Vera Serganova and\nGregg Zuckerman).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 188,
+      "image": "/penkov-website/img20.png",
+      "latex": "\\textstyle \\parbox{40mm}{April 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 191,
+      "image": "/penkov-website/img21.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the MSRI Workshop \\lq\\lq Quantum field theory\nand supersymmetry''.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 197,
+      "image": "/penkov-website/img22.png",
+      "latex": "\\textstyle \\parbox{40mm}{Sept. 2003}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 200,
+      "image": "/penkov-website/img23.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the workshop \\lq\\lq Locally finite Lie algebras\nat the Banff Research Institute, Canada.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 206,
+      "image": "/penkov-website/img24.png",
+      "latex": "\\textstyle \\parbox{40mm}{2003--2006}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 209,
+      "image": "/penkov-website/img25.png",
+      "latex": "\\textstyle \\parbox{105mm}{NSF Grant \\lq\\lq Lie Groups, Lie Algebras\nand Their Representations'' (jointly with Joseph A. Wolf and\nGeoffrey Mason).\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 231,
+      "image": "/penkov-website/img26.png",
+      "latex": "\\textstyle \\parbox{40mm}{1982-83}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 234,
+      "image": "/penkov-website/img27.png",
+      "latex": "\\textstyle \\parbox{105mm}{Research Assistant, Institute of Mathematics\\\\\nBulgarian Academy of Sciences, Sofia\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 240,
+      "image": "/penkov-website/img28.png",
+      "latex": "\\textstyle \\parbox{40mm}{May-June 1986}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 243,
+      "image": "/penkov-website/img29.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at Institute Fourier,\nGrenoble, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 249,
+      "image": "/penkov-website/img30.png",
+      "latex": "\\textstyle \\parbox{40mm}{1987-89}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 252,
+      "image": "/penkov-website/img31.png",
+      "latex": "\\textstyle \\parbox{105mm}{Research Fellow, Section of Algebra, Institute of\nMathematics, Bulgarian Academy of Sciences, Sofia, Bulgaria\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 258,
+      "image": "/penkov-website/img32.png",
+      "latex": "\\textstyle \\parbox{40mm}{Oct. 1989}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 261,
+      "image": "/penkov-website/img33.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University\nof Paris VII, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 267,
+      "image": "/penkov-website/img34.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan.-Dec. 1990}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 270,
+      "image": "/penkov-website/img35.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Assistant Professor, Department of Mathematics,\nUniversity of California at Berkeley\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 276,
+      "image": "/penkov-website/img36.png",
+      "latex": "\\textstyle \\parbox{40mm}{June-July 1990}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 279,
+      "image": "/penkov-website/img37.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the University of G\\uml ottingen,\nGermany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 285,
+      "image": "/penkov-website/img38.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan.--June 1991}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 288,
+      "image": "/penkov-website/img39.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Assistant Professor, Department of Mathematics,\nUniversity of California at Davis\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 294,
+      "image": "/penkov-website/img40.png",
+      "latex": "\\textstyle \\parbox{40mm}{July 1991--June 1993}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 297,
+      "image": "/penkov-website/img41.png",
+      "latex": "\\textstyle \\parbox{105mm}{Assistant Professor, Department of Mathematics,\\\\\nUniversity of California at Riverside\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 303,
+      "image": "/penkov-website/img42.png",
+      "latex": "\\textstyle \\parbox{40mm}{Sept.--Oct. 1993}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 306,
+      "image": "/penkov-website/img43.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Erwin Schr\\uml odinger\nInstitute,\\\\ Vienna, Austria\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 312,
+      "image": "/penkov-website/img44.png",
+      "latex": "\\textstyle \\parbox{40mm}{July 1993--June 2000}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 315,
+      "image": "/penkov-website/img45.png",
+      "latex": "\\textstyle \\parbox{105mm}{Associate Professor (tenured\nappointment), Department of Mathematics, University of\nCalifornia at Riverside\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 322,
+      "image": "/penkov-website/img46.png",
+      "latex": "\\textstyle \\parbox{40mm}{Apr.--May 1996}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 325,
+      "image": "/penkov-website/img47.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar and Program Organizer at\nThe Erwin Schr\\uml odinger Institute, Vienna, Austria\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 331,
+      "image": "/penkov-website/img48.png",
+      "latex": "\\textstyle \\parbox{40mm}{June 1996}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 334,
+      "image": "/penkov-website/img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 340,
+      "image": "/penkov-website/img50.png",
+      "latex": "\\textstyle \\parbox{40mm}{June 1997}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 343,
+      "image": "/penkov-website/img51.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University of Burgundy\\\\\nDijon, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 349,
+      "image": "/penkov-website/img52.png",
+      "latex": "\\textstyle \\parbox{40mm}{Sept. 1997}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 352,
+      "image": "/penkov-website/img53.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University Louis\nPasteur,\\\\ Strasbourg, France\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 358,
+      "image": "/penkov-website/img54.png",
+      "latex": "\\textstyle \\parbox{40mm}{Aug.--Sept. 1998}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 361,
+      "image": "/penkov-website/img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 367,
+      "image": "/penkov-website/img55.png",
+      "latex": "\\textstyle \\parbox{40mm}{Nov. 1999}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 370,
+      "image": "/penkov-website/img56.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at the University of Hamburg, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 375,
+      "image": "/penkov-website/img57.png",
+      "latex": "\\textstyle \\parbox{40mm}{April-June 2000}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 378,
+      "image": "/penkov-website/img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 384,
+      "image": "/penkov-website/img58.png",
+      "latex": "\\textstyle \\parbox{40mm}{July 2000 -- Oct 2004}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 387,
+      "image": "/penkov-website/img59.png",
+      "latex": "\\textstyle \\parbox{105mm}{Professor (tenured appointment), Department\nof\\\\ Mathematics, University of California at Riverside\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 393,
+      "image": "/penkov-website/img60.png",
+      "latex": "\\textstyle \\parbox{40mm}{Aug.--Sept. 2001}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 396,
+      "image": "/penkov-website/img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 402,
+      "image": "/penkov-website/img61.png",
+      "latex": "\\textstyle \\parbox{40mm}{Jan.--March 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 405,
+      "image": "/penkov-website/img62.png",
+      "latex": "\\textstyle \\parbox{105mm}{Program organizer and MSRI scholar, MSRI, Berkeley\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 410,
+      "image": "/penkov-website/img63.png",
+      "latex": "\\textstyle \\parbox{40mm}{Aug.--Sept. 2002}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 413,
+      "image": "/penkov-website/img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute\nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 419,
+      "image": "/penkov-website/img64.png",
+      "latex": "\\textstyle \\parbox{40mm}{Fall 2003}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 422,
+      "image": "/penkov-website/img65.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Professor at Yale University\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 427,
+      "image": "/penkov-website/img66.png",
+      "latex": "\\textstyle \\parbox{40mm}{Spring 2004}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 430,
+      "image": "/penkov-website/img49.png",
+      "latex": "\\textstyle \\parbox{105mm}{Visiting Scholar at the Max-Planck Institute \nof\\\\ Mathematics, Bonn, Germany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 436,
+      "image": "/penkov-website/img67.png",
+      "latex": "\\textstyle \\parbox{40mm}{Fall 2004--present}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 439,
+      "image": "/penkov-website/img68.png",
+      "latex": "\\textstyle \\parbox{105mm}{Professor, Jacobs University Bremen,\\\\\nGermany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 445,
+      "image": "/penkov-website/img67.png",
+      "latex": "\\textstyle \\parbox{40mm}{Fall 2004--present}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 448,
+      "image": "/penkov-website/img68.png",
+      "latex": "\\textstyle \\parbox{105mm}{Professor, Jacobs University Bremen,\\\\\nGermany\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 472,
+      "image": "/penkov-website/img69.png",
+      "latex": "D",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 492,
+      "image": "/penkov-website/img70.png",
+      "latex": "\\textstyle \\parbox{40mm}{2004}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 495,
+      "image": "/penkov-website/img71.png",
+      "latex": "\\textstyle \\parbox{105mm}{Founding coorganizer of the Program ''Darstellungsthe...\n...U-Bremen and the Universities of Bochum,\nDarmstadt, Hamburg, and K\\uml oln.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 504,
+      "image": "/penkov-website/img72.png",
+      "latex": "\\textstyle \\parbox{40mm}{2005}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 507,
+      "image": "/penkov-website/img73.png",
+      "latex": "\\textstyle \\parbox{105mm}{Coorganizer of the International Conference in Honor of\nR.O. Wells, Jr., IUB, December 1-2, 2005.\\\\ }",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 591,
+      "image": "/penkov-website/img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 621,
+      "image": "/penkov-website/img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 624,
+      "image": "/penkov-website/img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 632,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 636,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 675,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 679,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 682,
+      "image": "/penkov-website/img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 691,
+      "image": "/penkov-website/img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 722,
+      "image": "/penkov-website/img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 725,
+      "image": "/penkov-website/img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 756,
+      "image": "/penkov-website/img83.png",
+      "latex": "gl_{\\infty}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 796,
+      "image": "/penkov-website/img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/pubs.html",
+      "line": 277,
+      "image": "/penkov-website/img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 522,
+      "image": "/penkov-website/img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 552,
+      "image": "/penkov-website/img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 555,
+      "image": "/penkov-website/img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 563,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 567,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 606,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 610,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 613,
+      "image": "/penkov-website/img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 622,
+      "image": "/penkov-website/img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 653,
+      "image": "/penkov-website/img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 656,
+      "image": "/penkov-website/img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 703,
+      "image": "/penkov-website/img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 495,
+      "image": "/penkov-website/img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 525,
+      "image": "/penkov-website/img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 528,
+      "image": "/penkov-website/img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 536,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 540,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 579,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 583,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 586,
+      "image": "/penkov-website/img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 595,
+      "image": "/penkov-website/img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 626,
+      "image": "/penkov-website/img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 629,
+      "image": "/penkov-website/img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 660,
+      "image": "/penkov-website/img83.png",
+      "latex": "gl_{\\infty}",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 700,
+      "image": "/penkov-website/img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 514,
+      "image": "/penkov-website/img74.png",
+      "latex": "q(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 544,
+      "image": "/penkov-website/img75.png",
+      "latex": "\\mathfrak{gl}(m+n\\varepsilon)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 547,
+      "image": "/penkov-website/img76.png",
+      "latex": "p(m)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 555,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 559,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 598,
+      "image": "/penkov-website/img78.png",
+      "latex": "G",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 602,
+      "image": "/penkov-website/img77.png",
+      "latex": "G/P",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 605,
+      "image": "/penkov-website/img79.png",
+      "latex": "G=Q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 614,
+      "image": "/penkov-website/img80.png",
+      "latex": "q(n)",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 645,
+      "image": "/penkov-website/img81.png",
+      "latex": "W_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 648,
+      "image": "/penkov-website/img82.png",
+      "latex": "\\bar{S}_n",
+      "reason": "delimited math alt/title"
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 695,
+      "image": "/penkov-website/img84.png",
+      "latex": "\\mathfrak{gl}(\\infty)",
+      "reason": "delimited math alt/title"
+    }
+  ],
+  "other_images_for_manual_review": [
+    {
+      "file": "www/shortCV.html",
+      "line": 28,
+      "image": "file:/usr/lib/latex2html/icons/next.png",
+      "alt": "next",
+      "title": ""
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 30,
+      "image": "file:/usr/lib/latex2html/icons/up_g.png",
+      "alt": "up",
+      "title": ""
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 32,
+      "image": "file:/usr/lib/latex2html/icons/prev_g.png",
+      "alt": "previous",
+      "title": ""
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 852,
+      "image": "file:/usr/lib/latex2html/icons/next.png",
+      "alt": "next",
+      "title": ""
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 854,
+      "image": "file:/usr/lib/latex2html/icons/up_g.png",
+      "alt": "up",
+      "title": ""
+    },
+    {
+      "file": "www/shortCV.html",
+      "line": 856,
+      "image": "file:/usr/lib/latex2html/icons/prev_g.png",
+      "alt": "previous",
+      "title": ""
+    },
+    {
+      "file": "www/seminar7.html",
+      "line": 46,
+      "image": "fileadmin/templates/layout-1/images-layout/uni-logo.png",
+      "alt": "Universität Paderborn - Die Universität der Informationsgesellschaft",
+      "title": ""
+    },
+    {
+      "file": "www/poster3.html",
+      "line": 22,
+      "image": "BremenTownMusicians1.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "file": "www/poster3.html",
+      "line": 91,
+      "image": "startlogo_standard.gif",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "file": "www/poster3.html",
+      "line": 107,
+      "image": "dfg_logo.gif",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "file": "www/no-index.html",
+      "line": 204,
+      "image": "icons/ubuntu-logo.png",
+      "alt": "Ubuntu Logo",
+      "title": ""
+    },
+    {
+      "file": "www/tsanov_photo.html",
+      "line": 6,
+      "image": "./tsanov_photo.jpg",
+      "alt": "Group photo",
+      "title": ""
+    },
+    {
+      "file": "www/manin75.html",
+      "line": 120,
+      "image": "affiche_manin_1.jpg",
+      "alt": "Affiche Manin",
+      "title": ""
+    },
+    {
+      "file": "www/tsanov_conference.html",
+      "line": 44,
+      "image": "Tsanov-Poster.jpg",
+      "alt": "Poster Conference",
+      "title": ""
+    },
+    {
+      "file": "www/padova_conference/padova_conference.php",
+      "line": 85,
+      "image": "Ivan-Penkov-2.jpg",
+      "alt": "Picture 1",
+      "title": ""
+    },
+    {
+      "file": "www/padova_conference/padova_conference.php",
+      "line": 87,
+      "image": "20230523_121022.jpg",
+      "alt": "Picture 2",
+      "title": ""
+    },
+    {
+      "file": "www/padova_conference/padova_conference.php",
+      "line": 90,
+      "image": "Dipartimento Matematica Orizzontale Esteso.png",
+      "alt": "Picture 3",
+      "title": ""
+    },
+    {
+      "file": "www/ManinMemorial2025/manin2025.html",
+      "line": 157,
+      "image": "ManinMemorial2025.jpg",
+      "alt": "Affiche Manin",
+      "title": ""
+    },
+    {
+      "file": "www/ManinMemorial2025/manin75.html",
+      "line": 120,
+      "image": "affiche_manin_1.jpg",
+      "alt": "Affiche Manin",
+      "title": ""
+    },
+    {
+      "file": "www/SummerSchool2009/SummerSchool.html",
+      "line": 30,
+      "image": "./jacobs_logo_rgb_internet.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "www/SummerSchool2009/SummerSchool.html",
+      "line": 109,
+      "image": "./picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "www/SummerSchool2009/SummerSchool.html",
+      "line": 159,
+      "image": "./bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "www/SummerSchool2009/SummerSchool.html",
+      "line": 192,
+      "image": "./system_b5_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/SummerSchool.html",
+      "line": 200,
+      "image": "./system_a6_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/SummerSchool.html",
+      "line": 223,
+      "image": "./logo_stiftung.gif",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/SummerSchool.html",
+      "line": 25,
+      "image": "./jacobs_logo_rgb_internet.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/SummerSchool.html",
+      "line": 104,
+      "image": "./picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/SummerSchool.html",
+      "line": 154,
+      "image": "./bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/SummerSchool.html",
+      "line": 184,
+      "image": "./system_b5_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/SummerSchool.html",
+      "line": 192,
+      "image": "./system_a6_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/SummerSchool.html",
+      "line": 215,
+      "image": "./logo_stiftung.gif",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "www/SummerSchool2009/poster/SummerSchool.html",
+      "line": 21,
+      "image": "./jacobs_logo.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "www/SummerSchool2009/poster/SummerSchool.html",
+      "line": 336,
+      "image": "./picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "www/SummerSchool2009/poster/SummerSchool.html",
+      "line": 383,
+      "image": "./bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "www/SummerSchool2009/poster/SummerSchool.html",
+      "line": 414,
+      "image": "./picture_b5_up_big.jpg",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/poster/SummerSchool.html",
+      "line": 436,
+      "image": "./VWlogo.JPG",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "www/SummerSchool2009/poster/SummerSchool.html",
+      "line": 444,
+      "image": "./picture_a6_big.jpg",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 21,
+      "image": "./jacobs_logo.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 336,
+      "image": "./picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 383,
+      "image": "./bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 414,
+      "image": "./picture_b5_up_big.jpg",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 436,
+      "image": "./VWlogo.JPG",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "www/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 444,
+      "image": "./picture_a6_big.jpg",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "www/pics/naturalrootsystems/beachrootsystems.php",
+      "line": 33,
+      "image": "DSCN0077.JPG",
+      "alt": "Root System I",
+      "title": ""
+    },
+    {
+      "file": "www/pics/naturalrootsystems/beachrootsystems.php",
+      "line": 36,
+      "image": "DSCN0078.JPG",
+      "alt": "Root System II",
+      "title": ""
+    },
+    {
+      "file": "www/pics/naturalrootsystems/beachrootsystems.php",
+      "line": 39,
+      "image": "DSCN0081.JPG",
+      "alt": "Root System III",
+      "title": ""
+    },
+    {
+      "file": "www/pics/naturalrootsystems/beachrootsystems.php",
+      "line": 42,
+      "image": "DSCN0087.JPG",
+      "alt": "Root System IV",
+      "title": ""
+    },
+    {
+      "file": "www/pics/naturalrootsystems/beachrootsystems.php",
+      "line": 45,
+      "image": "DSCN0088.JPG",
+      "alt": "Root System V",
+      "title": ""
+    },
+    {
+      "file": "www/pics/naturalrootsystems/beachrootsystems.php",
+      "line": 48,
+      "image": "DSCN0104.JPG",
+      "alt": "Root System I",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 31,
+      "image": "BIP_4799.JPG",
+      "alt": "Picture 1",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 40,
+      "image": "BIP_4810.JPG",
+      "alt": "Picture 2",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 49,
+      "image": "BIP_4813.JPG",
+      "alt": "Picture 3",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 58,
+      "image": "BIP_4815.JPG",
+      "alt": "Picture 4",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 67,
+      "image": "BIP_4824.JPG",
+      "alt": "Picture 5",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 78,
+      "image": "BIP_4870_Chopped.JPG",
+      "alt": "Picture 6",
+      "title": ""
+    },
+    {
+      "file": "www/pics/birthday2017/birthdaypictures2017.php",
+      "line": 88,
+      "image": "BIP_4873.JPG",
+      "alt": "Picture 7",
+      "title": ""
+    },
+    {
+      "file": "docs/hosts.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/index.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/grads.html",
+      "line": 159,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/cv1.html",
+      "line": 159,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/past.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/contact.html",
+      "line": 159,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/current.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/research.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 28,
+      "image": "file:/usr/lib/latex2html/icons/next.png",
+      "alt": "next",
+      "title": ""
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 30,
+      "image": "file:/usr/lib/latex2html/icons/up_g.png",
+      "alt": "up",
+      "title": ""
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 32,
+      "image": "file:/usr/lib/latex2html/icons/prev_g.png",
+      "alt": "previous",
+      "title": ""
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 852,
+      "image": "file:/usr/lib/latex2html/icons/next.png",
+      "alt": "next",
+      "title": ""
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 854,
+      "image": "file:/usr/lib/latex2html/icons/up_g.png",
+      "alt": "up",
+      "title": ""
+    },
+    {
+      "file": "docs/shortCV.html",
+      "line": 856,
+      "image": "file:/usr/lib/latex2html/icons/prev_g.png",
+      "alt": "previous",
+      "title": ""
+    },
+    {
+      "file": "docs/pubs.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/cv.html",
+      "line": 159,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/seminar7.html",
+      "line": 46,
+      "image": "/penkov-website/fileadmin/templates/layout-1/images-layout/uni-logo.png",
+      "alt": "Universität Paderborn - Die Universität der Informationsgesellschaft",
+      "title": ""
+    },
+    {
+      "file": "docs/poster3.html",
+      "line": 22,
+      "image": "BremenTownMusicians1.jpg",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "file": "docs/poster3.html",
+      "line": 91,
+      "image": "/penkov-website/startlogo_standard.gif",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "file": "docs/poster3.html",
+      "line": 107,
+      "image": "/penkov-website/dfg_logo.gif",
+      "alt": "",
+      "title": ""
+    },
+    {
+      "file": "docs/past_conferences.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/cv_old.html",
+      "line": 159,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/no-index.html",
+      "line": 204,
+      "image": "/penkov-website/icons/ubuntu-logo.png",
+      "alt": "Ubuntu Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/iub05.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/semisimple_lie_algebra_structure.html",
+      "line": 161,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/tsanov_photo.html",
+      "line": 6,
+      "image": "/penkov-website/tsanov_photo.jpg",
+      "alt": "Group photo",
+      "title": ""
+    },
+    {
+      "file": "docs/manin75.html",
+      "line": 120,
+      "image": "/penkov-website/affiche_manin_1.jpg",
+      "alt": "Affiche Manin",
+      "title": ""
+    },
+    {
+      "file": "docs/tsanov_conference.html",
+      "line": 44,
+      "image": "/penkov-website/Tsanov-Poster.jpg",
+      "alt": "Poster Conference",
+      "title": ""
+    },
+    {
+      "file": "docs/padova_conference/padova_conference.html",
+      "line": 74,
+      "image": "/penkov-website/padova_conference/Ivan-Penkov-2.jpg",
+      "alt": "Picture 1",
+      "title": ""
+    },
+    {
+      "file": "docs/padova_conference/padova_conference.html",
+      "line": 76,
+      "image": "/penkov-website/padova_conference/20230523_121022.jpg",
+      "alt": "Picture 2",
+      "title": ""
+    },
+    {
+      "file": "docs/padova_conference/padova_conference.html",
+      "line": 79,
+      "image": "/penkov-website/padova_conference/Dipartimento%20Matematica%20Orizzontale%20Esteso.png",
+      "alt": "Picture 3",
+      "title": ""
+    },
+    {
+      "file": "docs/ManinMemorial2025/manin2025.html",
+      "line": 157,
+      "image": "/penkov-website/ManinMemorial2025/ManinMemorial2025.jpg",
+      "alt": "Affiche Manin",
+      "title": ""
+    },
+    {
+      "file": "docs/ManinMemorial2025/manin75.html",
+      "line": 120,
+      "image": "/penkov-website/affiche_manin_1.jpg",
+      "alt": "Affiche Manin",
+      "title": ""
+    },
+    {
+      "file": "docs/cvs/cv.html",
+      "line": 159,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/SummerSchool2009/SummerSchool.html",
+      "line": 30,
+      "image": "/penkov-website/SummerSchool2009/jacobs_logo_rgb_internet.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "docs/SummerSchool2009/SummerSchool.html",
+      "line": 109,
+      "image": "/penkov-website/SummerSchool2009/picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "docs/SummerSchool2009/SummerSchool.html",
+      "line": 159,
+      "image": "/penkov-website/SummerSchool2009/bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "docs/SummerSchool2009/SummerSchool.html",
+      "line": 192,
+      "image": "/penkov-website/SummerSchool2009/system_b5_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/SummerSchool.html",
+      "line": 200,
+      "image": "/penkov-website/SummerSchool2009/system_a6_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/SummerSchool.html",
+      "line": 223,
+      "image": "/penkov-website/SummerSchool2009/logo_stiftung.gif",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/SummerSchool.html",
+      "line": 25,
+      "image": "/penkov-website/SummerSchool2009/backup/jacobs_logo_rgb_internet.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/SummerSchool.html",
+      "line": 104,
+      "image": "/penkov-website/SummerSchool2009/backup/picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/SummerSchool.html",
+      "line": 154,
+      "image": "/penkov-website/SummerSchool2009/backup/bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/SummerSchool.html",
+      "line": 184,
+      "image": "/penkov-website/SummerSchool2009/backup/system_b5_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/SummerSchool.html",
+      "line": 192,
+      "image": "/penkov-website/SummerSchool2009/backup/system_a6_blue.JPG",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/SummerSchool.html",
+      "line": 215,
+      "image": "/penkov-website/SummerSchool2009/backup/logo_stiftung.gif",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "docs/SummerSchool2009/poster/SummerSchool.html",
+      "line": 21,
+      "image": "/penkov-website/SummerSchool2009/poster/jacobs_logo.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "docs/SummerSchool2009/poster/SummerSchool.html",
+      "line": 336,
+      "image": "/penkov-website/SummerSchool2009/poster/picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "docs/SummerSchool2009/poster/SummerSchool.html",
+      "line": 383,
+      "image": "/penkov-website/SummerSchool2009/poster/bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "docs/SummerSchool2009/poster/SummerSchool.html",
+      "line": 414,
+      "image": "/penkov-website/SummerSchool2009/poster/picture_b5_up_big.jpg",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/poster/SummerSchool.html",
+      "line": 436,
+      "image": "/penkov-website/SummerSchool2009/poster/VWlogo.JPG",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "docs/SummerSchool2009/poster/SummerSchool.html",
+      "line": 444,
+      "image": "/penkov-website/SummerSchool2009/poster/picture_a6_big.jpg",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 21,
+      "image": "/penkov-website/SummerSchool2009/backup/poster/jacobs_logo.jpg",
+      "alt": "",
+      "title": "Jacobs University"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 336,
+      "image": "/penkov-website/SummerSchool2009/backup/poster/picture_e6.JPG",
+      "alt": "",
+      "title": "The root system of E6 projected from 6 dimensions down to 2. Picture by John Stembridge"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 383,
+      "image": "/penkov-website/SummerSchool2009/backup/poster/bremen1.jpg",
+      "alt": "",
+      "title": "Bremen Marktplatz panorama by Ananda Pitt"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 414,
+      "image": "/penkov-website/SummerSchool2009/backup/poster/picture_b5_up_big.jpg",
+      "alt": "",
+      "title": "Root diagram of type B5 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 436,
+      "image": "/penkov-website/SummerSchool2009/backup/poster/VWlogo.JPG",
+      "alt": "",
+      "title": "Volkswagenstiftung"
+    },
+    {
+      "file": "docs/SummerSchool2009/backup/poster/SummerSchool.html",
+      "line": 444,
+      "image": "/penkov-website/SummerSchool2009/backup/poster/picture_a6_big.jpg",
+      "alt": "",
+      "title": "Root diagram of A6 given a weight triangularization. Picture by Anthony Joseph"
+    },
+    {
+      "file": "docs/pics/alanfest/videolistzalan.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 209,
+      "image": "/penkov-website/pics/naturalrootsystems/DSCN0077.JPG",
+      "alt": "Root System I",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 212,
+      "image": "/penkov-website/pics/naturalrootsystems/DSCN0078.JPG",
+      "alt": "Root System II",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 215,
+      "image": "/penkov-website/pics/naturalrootsystems/DSCN0081.JPG",
+      "alt": "Root System III",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 218,
+      "image": "/penkov-website/pics/naturalrootsystems/DSCN0087.JPG",
+      "alt": "Root System IV",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 221,
+      "image": "/penkov-website/pics/naturalrootsystems/DSCN0088.JPG",
+      "alt": "Root System V",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/naturalrootsystems/beachrootsystems.html",
+      "line": 224,
+      "image": "/penkov-website/pics/naturalrootsystems/DSCN0104.JPG",
+      "alt": "Root System I",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/hoyt.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/frenkel.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/dimitrov.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/serganova.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/zuckerman.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/grantcharov.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/videolist.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 207,
+      "image": "/penkov-website/pics/birthday2017/BIP_4799.JPG",
+      "alt": "Picture 1",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 216,
+      "image": "/penkov-website/pics/birthday2017/BIP_4810.JPG",
+      "alt": "Picture 2",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 225,
+      "image": "/penkov-website/pics/birthday2017/BIP_4813.JPG",
+      "alt": "Picture 3",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 234,
+      "image": "/penkov-website/pics/birthday2017/BIP_4815.JPG",
+      "alt": "Picture 4",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 243,
+      "image": "/penkov-website/pics/birthday2017/BIP_4824.JPG",
+      "alt": "Picture 5",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 254,
+      "image": "/penkov-website/pics/birthday2017/BIP_4870_Chopped.JPG",
+      "alt": "Picture 6",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/birthdaypictures2017.html",
+      "line": 264,
+      "image": "/penkov-website/pics/birthday2017/BIP_4873.JPG",
+      "alt": "Picture 7",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/penkov.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/chirvasitu.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/birthday2017/petukhov.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/workshopmay2022/videolistworkshop.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    },
+    {
+      "file": "docs/pics/zuckermanfest/videolistz.html",
+      "line": 160,
+      "image": "/penkov-website/img_text_new.jpg",
+      "alt": "Site Logo",
+      "title": ""
+    }
+  ],
+  "other_image_count": 142,
+  "by_source_file": {
+    "www/cv_old.php": 13,
+    "www/shortCV.html": 94,
+    "www/cv1.php": 12,
+    "www/pubs.php": 1,
+    "www/cv.php": 12,
+    "www/papers/pubs.php": 1,
+    "www/www/pubs.php": 1,
+    "www/www/cv.php": 12,
+    "www/cvs/cv.php": 12,
+    "docs/cv1.html": 12,
+    "docs/shortCV.html": 94,
+    "docs/pubs.html": 1,
+    "docs/cv.html": 12,
+    "docs/cv_old.html": 13,
+    "docs/cvs/cv.html": 12
+  },
+  "note": "All image tags without mathematical alt/title are only audited, not converted. This cannot detect formulas whose meaning is stored only in their pixels."
+}
